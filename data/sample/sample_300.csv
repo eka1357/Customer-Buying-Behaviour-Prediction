@@ -1,0 +1,301 @@
+customer_id,origin,destination,route_region,cabin_class,booking_channel,trip_type,booking_lead_days,num_passengers,ticket_price_gbp,flight_duration_hrs,wants_extra_baggage,wants_seat_upgrade,is_frequent_flyer,prior_bookings,review_text,sentiment_score,review_word_count,completed_purchase
+BA10000,London Heathrow,Los Angeles,Transatlantic,Economy,Travel Agent,Round Trip,58,1,418.05,8.5,1,1,0,0,"The lounge access was a real bonus, relaxing before the flight",0.935,11,1
+BA10001,Manchester,Malaga,Europe,Premium Economy,Mobile App,One Way,151,1,258.83,5.7,0,0,1,3,"Flight was okay, crew were polite but not particularly memorable",0.179,10,1
+BA10002,London Gatwick,Barcelona,Europe,Business,Travel Agent,Round Trip,118,2,1083.05,1.4,0,0,1,2,"Check-in was fine, nothing to complain about but nothing special",-0.068,10,1
+BA10003,London Heathrow,Singapore,Asia,Economy,Direct Website,Round Trip,26,1,386.07,9.5,1,0,0,19,"Terrible ground handling, waited over an hour for bags at carousel",-0.708,11,0
+BA10004,Manchester,Malaga,Europe,First,Mobile App,Round Trip,119,1,3465.89,4.4,1,0,0,12,"Fairly standard flight, crew were okay and food was passable",-0.012,10,1
+BA10005,London Heathrow,Singapore,Asia,Business,Travel Agent,Round Trip,168,1,4409.59,6.2,0,0,0,18,"Typical economy experience, got from A to B without any issues",-0.043,11,1
+BA10006,London Heathrow,Singapore,Asia,Economy,Third Party OTA,Round Trip,13,3,339.48,12.6,1,0,0,17,"The food quality exceeded my expectations, great meal options",0.875,9,1
+BA10007,London Heathrow,New York JFK,Transatlantic,First,Direct Website,Multi-City,138,2,9972.54,11.2,0,0,1,16,Lost my luggage and the customer service was completely useless,-0.911,10,0
+BA10008,Manchester,Malaga,Europe,Economy,Travel Agent,Multi-City,130,2,161.48,13.5,0,0,0,3,"Crew were professional and welcoming, made the long haul bearable",0.497,10,0
+BA10009,London Heathrow,Sydney,Asia Pacific,Economy,Direct Website,Round Trip,146,4,540.74,4.4,1,0,0,5,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.89,10,0
+BA10010,Edinburgh,London Heathrow,Domestic,Premium Economy,Mobile App,Multi-City,177,1,169.97,8.4,1,1,1,18,Impressed by how smoothly everything ran from check-in to landing,0.79,10,1
+BA10011,Edinburgh,London Heathrow,Domestic,Economy,Direct Website,Round Trip,162,1,52.0,8.7,0,1,1,18,"Excellent service throughout the flight, crew were attentive and friendly",0.916,10,1
+BA10012,London Heathrow,Singapore,Asia,Premium Economy,Third Party OTA,Round Trip,25,1,897.31,11.8,0,0,1,10,"Efficient check-in process, no queues, flight was punctual",0.647,8,0
+BA10013,London Heathrow,Los Angeles,Transatlantic,Economy,Mobile App,Round Trip,138,1,316.16,14.5,0,0,1,20,Staff went above and beyond to make the journey pleasant,0.678,10,0
+BA10014,London Heathrow,New York JFK,Transatlantic,Economy,Mobile App,Round Trip,105,1,294.63,6.6,1,0,0,9,"Efficient check-in process, no queues, flight was punctual",0.941,8,1
+BA10015,Manchester,Malaga,Europe,First,Third Party OTA,Round Trip,49,1,2574.67,2.9,1,0,0,16,"Flight met basic expectations, nothing to write home about",0.194,9,1
+BA10016,Manchester,Malaga,Europe,Economy,Mobile App,Round Trip,153,1,104.68,8.5,0,0,0,18,"Check-in was fine, nothing to complain about but nothing special",-0.052,10,0
+BA10017,London Gatwick,Barcelona,Europe,Economy,Mobile App,Multi-City,81,1,162.04,14.4,0,1,0,18,Impressed by how smoothly everything ran from check-in to landing,0.787,10,1
+BA10018,London Heathrow,Los Angeles,Transatlantic,Business,Mobile App,Multi-City,68,1,2694.66,8.0,0,0,0,20,"Smooth boarding process and on-time departure, very impressed",0.928,8,1
+BA10019,Manchester,Malaga,Europe,Economy,Direct Website,Round Trip,68,1,101.69,7.5,1,0,0,16,"Friendly cabin crew and delicious food, perfect experience",0.493,8,1
+BA10020,London Heathrow,New York JFK,Transatlantic,Economy,Third Party OTA,One Way,12,1,423.9,8.3,0,0,1,4,"Boarding was chaotic and disorganized, very stressful experience",-0.216,8,1
+BA10021,London Gatwick,Barcelona,Europe,Business,Mobile App,One Way,33,1,1262.78,12.9,1,1,1,17,"Outstanding in-flight entertainment, time flew by",0.878,6,0
+BA10022,London Gatwick,Paris CDG,Europe,Business,Mobile App,Round Trip,42,4,885.9,4.4,0,0,0,7,"Check-in was fine, nothing to complain about but nothing special",-0.09,10,0
+BA10023,London Heathrow,Los Angeles,Transatlantic,Premium Economy,Direct Website,One Way,57,1,962.43,14.0,1,1,1,2,"Decent entertainment selection, flight was a bit bumpy at times",0.022,10,0
+BA10024,London Heathrow,Sydney,Asia Pacific,Economy,Third Party OTA,Multi-City,138,1,692.38,6.8,1,1,0,10,"Outstanding in-flight entertainment, time flew by",0.982,6,1
+BA10025,Manchester,Malaga,Europe,Economy,Third Party OTA,Multi-City,49,1,141.7,1.7,0,0,1,13,Flight delayed by three hours with no communication from the airline,-0.584,11,0
+BA10026,London Gatwick,Barcelona,Europe,Business,Travel Agent,Multi-City,32,2,1128.64,10.1,0,1,0,12,Staff went above and beyond to make the journey pleasant,0.8,10,1
+BA10027,London Heathrow,Dubai,Middle East,Business,Travel Agent,One Way,141,3,2750.95,11.7,0,0,1,15,"Comfortable seats with good legroom, would definitely fly again",0.658,9,1
+BA10028,London Heathrow,Dubai,Middle East,First,Direct Website,One Way,132,2,8196.7,14.3,1,1,1,7,"Seats were uncomfortable and cramped, terrible for a long haul flight",-0.345,11,0
+BA10029,Edinburgh,London Heathrow,Domestic,Economy,Third Party OTA,One Way,162,2,69.55,11.5,1,0,0,3,"Overbooked flight, had to wait hours before getting a seat",-0.604,10,1
+BA10030,London Heathrow,Singapore,Asia,Economy,Third Party OTA,Round Trip,143,1,488.74,9.2,0,0,0,14,"Typical economy experience, got from A to B without any issues",-0.047,11,1
+BA10031,Manchester,Malaga,Europe,Premium Economy,Third Party OTA,Round Trip,122,1,340.77,4.0,0,1,1,9,"Terrible ground handling, waited over an hour for bags at carousel",-0.49,11,0
+BA10032,London Gatwick,Barcelona,Europe,Economy,Direct Website,Round Trip,39,1,111.79,13.2,0,1,0,12,"Wifi did not work despite being charged for it, no refund provided",-0.829,12,0
+BA10033,Edinburgh,London Heathrow,Domestic,First,Direct Website,Multi-City,98,1,1914.36,13.1,0,0,0,19,Mediocre food but the seat was comfortable enough for a short hop,0.201,12,0
+BA10034,London City,Amsterdam,Europe,Economy,Travel Agent,One Way,125,1,154.6,8.9,0,0,0,12,Impressed by how smoothly everything ran from check-in to landing,0.879,10,1
+BA10035,London Heathrow,New York JFK,Transatlantic,Economy,Third Party OTA,Round Trip,119,1,517.8,12.2,1,0,0,8,"Clean aircraft with modern entertainment system, very enjoyable",0.527,8,1
+BA10036,London City,Amsterdam,Europe,Economy,Direct Website,One Way,58,2,104.77,10.0,0,0,1,15,"Boarding was chaotic and disorganized, very stressful experience",-0.968,8,1
+BA10037,Edinburgh,London Heathrow,Domestic,Economy,Third Party OTA,Multi-City,66,2,74.67,8.7,1,0,0,9,"Great value for money, the service quality was surprisingly high",0.978,10,1
+BA10038,London Gatwick,Paris CDG,Europe,Premium Economy,Mobile App,Round Trip,152,2,377.27,5.5,0,0,0,1,"Seats were uncomfortable and cramped, terrible for a long haul flight",-0.442,11,0
+BA10039,London Gatwick,Paris CDG,Europe,First,Travel Agent,Round Trip,130,2,3843.14,3.2,0,0,0,13,"Efficient check-in process, no queues, flight was punctual",0.893,8,1
+BA10040,Manchester,Malaga,Europe,First,Travel Agent,Multi-City,138,2,3629.36,11.1,0,1,0,7,"Terrible ground handling, waited over an hour for bags at carousel",-0.415,11,0
+BA10041,Edinburgh,London Heathrow,Domestic,Business,Third Party OTA,One Way,8,1,445.66,7.9,0,0,1,0,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.527,10,1
+BA10042,London Heathrow,Singapore,Asia,Economy,Mobile App,Multi-City,105,1,462.26,5.0,1,1,0,7,"Wifi did not work despite being charged for it, no refund provided",-0.619,12,0
+BA10043,Edinburgh,London Heathrow,Domestic,Economy,Third Party OTA,Multi-City,136,1,53.38,11.0,1,1,1,3,"Fairly standard flight, crew were okay and food was passable",0.032,10,0
+BA10044,London Heathrow,Dubai,Middle East,Economy,Mobile App,Multi-City,124,1,231.11,10.5,1,1,1,0,Rude crew members made the whole journey unpleasant,-0.58,8,0
+BA10045,London Heathrow,Dubai,Middle East,Economy,Direct Website,Round Trip,142,1,269.71,13.7,0,0,0,8,"Typical economy experience, got from A to B without any issues",-0.059,11,1
+BA10046,London City,Amsterdam,Europe,Economy,Direct Website,One Way,126,1,163.73,9.1,1,1,0,13,Flight delayed by three hours with no communication from the airline,-0.879,11,0
+BA10047,Edinburgh,London Heathrow,Domestic,Economy,Third Party OTA,One Way,114,1,67.6,4.4,0,0,1,6,"Overbooked flight, had to wait hours before getting a seat",-0.756,10,0
+BA10048,London Heathrow,Los Angeles,Transatlantic,Economy,Mobile App,Round Trip,142,1,303.6,10.2,1,1,0,2,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.814,10,1
+BA10049,London Heathrow,Sydney,Asia Pacific,First,Mobile App,One Way,30,2,8722.94,6.8,0,0,0,9,"No apology for the three hour delay, extremely disappointing service",-0.787,10,1
+BA10050,London City,Amsterdam,Europe,First,Travel Agent,Multi-City,104,4,3703.27,14.0,0,0,1,7,"Cabin was too hot for the entire duration, staff ignored complaints",-0.65,11,0
+BA10051,Edinburgh,London Heathrow,Domestic,Business,Direct Website,Multi-City,69,2,637.09,14.1,1,0,0,15,"Food was disappointing, cold and tasteless, would not pay for it again",-0.624,12,0
+BA10052,London City,Amsterdam,Europe,Economy,Third Party OTA,One Way,83,2,139.66,5.1,0,0,1,2,"Decent entertainment selection, flight was a bit bumpy at times",0.065,10,1
+BA10053,London Gatwick,Barcelona,Europe,Economy,Third Party OTA,Multi-City,1,2,136.3,8.3,0,0,1,8,"Overbooked flight, had to wait hours before getting a seat",-0.957,10,0
+BA10054,London Heathrow,Sydney,Asia Pacific,Premium Economy,Third Party OTA,Round Trip,8,4,953.66,7.1,0,1,0,3,"Check-in staff were rude and unhelpful, very poor customer service",-0.432,10,0
+BA10055,London Heathrow,Los Angeles,Transatlantic,First,Mobile App,One Way,75,2,9993.56,12.6,1,1,0,4,"Better than expected legroom in economy, flight was quiet and pleasant",0.689,11,1
+BA10056,London Heathrow,Sydney,Asia Pacific,Premium Economy,Travel Agent,Multi-City,69,3,1561.67,8.3,0,0,0,10,Staff went above and beyond to make the journey pleasant,0.902,10,1
+BA10057,Manchester,Malaga,Europe,Premium Economy,Third Party OTA,One Way,49,4,233.78,14.3,0,0,0,12,"Efficient check-in process, no queues, flight was punctual",0.54,8,1
+BA10058,London Heathrow,Dubai,Middle East,Premium Economy,Direct Website,Round Trip,129,4,854.53,14.1,0,0,0,20,"Smooth boarding process and on-time departure, very impressed",0.925,8,1
+BA10059,London Heathrow,Los Angeles,Transatlantic,Premium Economy,Travel Agent,One Way,160,2,1202.36,12.7,0,0,0,15,"Terrible ground handling, waited over an hour for bags at carousel",-0.737,11,0
+BA10060,London Heathrow,New York JFK,Transatlantic,Business,Direct Website,Round Trip,162,2,2556.63,13.2,0,0,0,9,"Comfortable seats with good legroom, would definitely fly again",0.848,9,1
+BA10061,London Heathrow,New York JFK,Transatlantic,Economy,Direct Website,One Way,92,1,346.94,7.6,1,0,0,7,"Friendly cabin crew and delicious food, perfect experience",0.647,8,1
+BA10062,Edinburgh,London Heathrow,Domestic,Economy,Mobile App,One Way,164,1,54.08,4.9,0,1,0,18,"Excellent service throughout the flight, crew were attentive and friendly",0.939,10,1
+BA10063,London Gatwick,Paris CDG,Europe,First,Travel Agent,One Way,78,1,2663.56,4.5,1,0,1,12,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.464,10,1
+BA10064,Edinburgh,London Heathrow,Domestic,First,Direct Website,Multi-City,128,3,1603.89,9.4,0,0,0,4,"On-time departure which was the main thing, rest was fairly average",0.143,11,1
+BA10065,London Heathrow,New York JFK,Transatlantic,Economy,Third Party OTA,Round Trip,149,1,345.64,7.6,1,0,0,16,"Outstanding in-flight entertainment, time flew by",0.577,6,1
+BA10066,London Heathrow,Sydney,Asia Pacific,Economy,Travel Agent,One Way,76,2,618.86,14.0,1,0,0,12,"Smooth boarding process and on-time departure, very impressed",0.681,8,1
+BA10067,Manchester,Malaga,Europe,Economy,Direct Website,One Way,4,1,133.1,7.2,0,0,1,7,"Clean aircraft with modern entertainment system, very enjoyable",0.804,8,1
+BA10068,Edinburgh,London Heathrow,Domestic,Business,Travel Agent,Multi-City,57,2,468.26,2.3,1,0,1,15,"Cabin was too hot for the entire duration, staff ignored complaints",-0.272,11,0
+BA10069,London Heathrow,Singapore,Asia,Business,Mobile App,One Way,117,1,2917.48,13.7,0,1,0,13,"Fairly standard flight, crew were okay and food was passable",0.068,10,0
+BA10070,London Heathrow,Sydney,Asia Pacific,Economy,Travel Agent,Round Trip,114,1,544.89,14.1,0,0,0,6,"Clean aircraft with modern entertainment system, very enjoyable",0.46,8,1
+BA10071,London City,Amsterdam,Europe,Economy,Mobile App,Multi-City,164,2,150.11,3.7,1,0,0,18,"Crew were professional and welcoming, made the long haul bearable",0.6,10,0
+BA10072,London Heathrow,Singapore,Asia,Economy,Mobile App,Multi-City,1,1,354.29,8.8,0,1,0,7,"Flight was okay, crew were polite but not particularly memorable",0.116,10,0
+BA10073,London Heathrow,New York JFK,Transatlantic,Economy,Travel Agent,Round Trip,33,2,400.44,1.3,0,0,1,19,"Wifi did not work despite being charged for it, no refund provided",-0.949,12,0
+BA10074,Manchester,Malaga,Europe,Economy,Third Party OTA,Multi-City,8,1,143.84,1.7,0,0,1,4,"Overbooked flight, had to wait hours before getting a seat",-0.659,10,1
+BA10075,London Heathrow,Sydney,Asia Pacific,Business,Travel Agent,One Way,153,2,3112.56,6.7,0,0,0,6,"The seat I paid extra for was broken, no compensation offered",-0.656,11,0
+BA10076,London Heathrow,Singapore,Asia,Premium Economy,Travel Agent,One Way,103,1,1662.9,2.0,0,0,1,2,"Efficient check-in process, no queues, flight was punctual",0.588,8,1
+BA10077,London Heathrow,Los Angeles,Transatlantic,First,Travel Agent,Round Trip,143,1,9285.68,14.1,0,0,0,1,"Fairly standard flight, crew were okay and food was passable",0.032,10,1
+BA10078,Edinburgh,London Heathrow,Domestic,Economy,Travel Agent,Round Trip,148,2,77.51,12.4,1,0,0,13,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.535,10,1
+BA10079,Edinburgh,London Heathrow,Domestic,Business,Direct Website,Multi-City,169,3,638.91,1.7,1,1,1,12,"The food quality exceeded my expectations, great meal options",0.564,9,1
+BA10080,London Heathrow,New York JFK,Transatlantic,Economy,Mobile App,One Way,108,1,460.87,1.4,1,1,1,19,Staff went above and beyond to make the journey pleasant,0.833,10,1
+BA10081,London Heathrow,Los Angeles,Transatlantic,Economy,Third Party OTA,Multi-City,109,1,395.48,9.9,1,0,0,16,Staff went above and beyond to make the journey pleasant,0.529,10,1
+BA10082,London Heathrow,New York JFK,Transatlantic,Economy,Third Party OTA,Multi-City,15,1,379.1,6.0,1,0,0,4,"Comfortable seats with good legroom, would definitely fly again",0.86,9,1
+BA10083,London Heathrow,Singapore,Asia,Business,Travel Agent,Round Trip,102,3,3318.1,2.3,0,0,0,9,"Excellent service throughout the flight, crew were attentive and friendly",0.676,10,1
+BA10084,London Heathrow,New York JFK,Transatlantic,Economy,Mobile App,Multi-City,118,3,422.09,3.8,0,1,0,10,"Standard service, expected better but it was acceptable overall",0.075,9,1
+BA10085,London Heathrow,Dubai,Middle East,Economy,Direct Website,Multi-City,131,1,381.16,2.9,1,1,1,19,Lost my luggage and the customer service was completely useless,-0.418,10,0
+BA10086,London Heathrow,Los Angeles,Transatlantic,Economy,Third Party OTA,One Way,145,2,584.04,1.7,1,0,1,14,"Outstanding in-flight entertainment, time flew by",0.929,6,1
+BA10087,London City,Amsterdam,Europe,First,Travel Agent,One Way,152,1,2682.73,9.2,1,0,0,2,"Entertainment system kept crashing, screens were dirty and outdated",-0.631,9,1
+BA10088,Manchester,Malaga,Europe,Premium Economy,Third Party OTA,Multi-City,142,4,370.01,6.9,1,0,1,1,Flight delayed by three hours with no communication from the airline,-0.64,11,0
+BA10089,London Gatwick,Barcelona,Europe,First,Direct Website,Multi-City,166,1,3155.22,10.1,1,0,0,10,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.995,10,1
+BA10090,London Heathrow,New York JFK,Transatlantic,First,Travel Agent,Round Trip,85,1,13475.85,13.4,0,1,1,4,"Entertainment system kept crashing, screens were dirty and outdated",-0.798,9,0
+BA10091,London Heathrow,Sydney,Asia Pacific,First,Third Party OTA,Round Trip,153,2,14926.14,2.0,0,0,0,16,"Friendly cabin crew and delicious food, perfect experience",0.626,8,1
+BA10092,London Gatwick,Paris CDG,Europe,Business,Travel Agent,Round Trip,93,1,815.65,7.7,1,1,0,3,"Decent entertainment selection, flight was a bit bumpy at times",0.279,10,1
+BA10093,Manchester,Malaga,Europe,First,Direct Website,Multi-City,87,3,3589.44,1.4,0,0,1,14,"The seat I paid extra for was broken, no compensation offered",-0.699,11,1
+BA10094,London Gatwick,Barcelona,Europe,First,Mobile App,One Way,157,1,3852.57,14.3,0,0,1,18,"Cabin was too hot for the entire duration, staff ignored complaints",-0.813,11,1
+BA10095,London City,Amsterdam,Europe,Economy,Third Party OTA,Multi-City,136,1,105.0,10.5,0,0,0,3,"Comfortable seats with good legroom, would definitely fly again",0.881,9,1
+BA10096,Manchester,Malaga,Europe,Economy,Travel Agent,Round Trip,42,1,160.48,1.5,0,0,0,13,"Flight was okay, crew were polite but not particularly memorable",0.232,10,1
+BA10097,Manchester,Malaga,Europe,Economy,Mobile App,One Way,21,1,112.16,10.3,1,1,0,15,"Outstanding in-flight entertainment, time flew by",0.459,6,1
+BA10098,London Heathrow,Dubai,Middle East,First,Third Party OTA,One Way,158,1,9507.11,4.9,0,0,0,7,Staff went above and beyond to make the journey pleasant,0.529,10,1
+BA10099,London Heathrow,New York JFK,Transatlantic,Economy,Third Party OTA,Multi-City,160,1,479.79,9.2,0,0,1,0,"Outstanding in-flight entertainment, time flew by",0.7,6,1
+BA10100,London Heathrow,Singapore,Asia,Business,Third Party OTA,Round Trip,171,2,3809.02,1.3,0,0,0,15,Lost my luggage and the customer service was completely useless,-0.946,10,0
+BA10101,London Gatwick,Paris CDG,Europe,Economy,Travel Agent,Multi-City,5,1,148.81,5.4,0,0,1,17,"Comfortable seats with good legroom, would definitely fly again",0.84,9,1
+BA10102,London Heathrow,Dubai,Middle East,First,Third Party OTA,Multi-City,123,2,5081.22,13.6,1,0,0,10,"Standard service, expected better but it was acceptable overall",0.186,9,0
+BA10103,Manchester,Malaga,Europe,Premium Economy,Third Party OTA,One Way,10,2,370.88,11.0,1,0,0,12,"Clean aircraft with modern entertainment system, very enjoyable",0.917,8,1
+BA10104,London Gatwick,Paris CDG,Europe,Economy,Mobile App,One Way,178,1,119.66,5.2,0,0,1,9,"Fairly standard flight, crew were okay and food was passable",0.007,10,1
+BA10105,London Heathrow,Los Angeles,Transatlantic,Economy,Travel Agent,One Way,115,2,507.68,14.2,0,0,0,20,"The lounge access was a real bonus, relaxing before the flight",0.666,11,1
+BA10106,London Heathrow,New York JFK,Transatlantic,Economy,Third Party OTA,One Way,132,3,523.71,5.7,1,1,0,11,Flight delayed by three hours with no communication from the airline,-0.886,11,0
+BA10107,Edinburgh,London Heathrow,Domestic,Economy,Mobile App,Multi-City,116,4,57.41,10.9,1,1,0,0,"Crew were professional and welcoming, made the long haul bearable",0.446,10,1
+BA10108,London City,Amsterdam,Europe,Business,Third Party OTA,Multi-City,31,1,1126.5,7.0,0,1,1,2,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.529,10,1
+BA10109,London City,Amsterdam,Europe,Economy,Travel Agent,Multi-City,89,2,143.79,3.8,0,0,0,16,"Entertainment system kept crashing, screens were dirty and outdated",-0.287,9,0
+BA10110,London Heathrow,Singapore,Asia,Economy,Mobile App,One Way,7,1,514.53,8.0,1,0,0,15,"Cabin was too hot for the entire duration, staff ignored complaints",-0.357,11,0
+BA10111,London Gatwick,Paris CDG,Europe,Business,Direct Website,Round Trip,82,2,1216.32,6.7,0,0,0,4,Impressed by how smoothly everything ran from check-in to landing,0.71,10,1
+BA10112,London Heathrow,New York JFK,Transatlantic,Economy,Mobile App,One Way,43,1,557.11,4.5,0,1,0,17,"On-time departure which was the main thing, rest was fairly average",0.038,11,0
+BA10113,London Heathrow,Sydney,Asia Pacific,Business,Direct Website,Multi-City,165,1,5312.29,1.9,1,0,1,0,"Flight was okay, crew were polite but not particularly memorable",-0.032,10,0
+BA10114,Edinburgh,London Heathrow,Domestic,Economy,Mobile App,Multi-City,107,2,82.18,7.0,0,0,0,9,"Outstanding in-flight entertainment, time flew by",0.776,6,1
+BA10115,London Heathrow,New York JFK,Transatlantic,Economy,Third Party OTA,One Way,124,1,509.85,7.8,0,0,1,11,"The food quality exceeded my expectations, great meal options",0.588,9,1
+BA10116,London Heathrow,Los Angeles,Transatlantic,Economy,Mobile App,One Way,32,1,548.06,13.6,0,0,0,10,"Smooth boarding process and on-time departure, very impressed",0.43,8,0
+BA10117,London Gatwick,Barcelona,Europe,Economy,Mobile App,One Way,132,1,126.46,4.6,0,1,0,1,"Typical economy experience, got from A to B without any issues",-0.091,11,0
+BA10118,Edinburgh,London Heathrow,Domestic,First,Third Party OTA,One Way,138,1,1728.58,5.7,1,0,0,6,"The food quality exceeded my expectations, great meal options",0.929,9,1
+BA10119,London Heathrow,Sydney,Asia Pacific,Economy,Third Party OTA,Multi-City,116,2,696.81,11.1,1,0,1,11,"Great value for money, the service quality was surprisingly high",0.808,10,1
+BA10120,London Heathrow,Singapore,Asia,Business,Third Party OTA,Multi-City,11,1,2903.37,3.0,0,1,0,10,"Clean aircraft with modern entertainment system, very enjoyable",0.882,8,1
+BA10121,Edinburgh,London Heathrow,Domestic,First,Travel Agent,Multi-City,87,2,1779.43,5.0,1,0,0,18,"Cabin was too hot for the entire duration, staff ignored complaints",-0.433,11,0
+BA10122,London Heathrow,New York JFK,Transatlantic,Business,Third Party OTA,One Way,168,2,3445.74,2.8,0,0,0,12,"The seat I paid extra for was broken, no compensation offered",-0.818,11,1
+BA10123,London Heathrow,Singapore,Asia,Economy,Direct Website,Round Trip,5,1,566.57,10.5,0,0,0,1,"Efficient check-in process, no queues, flight was punctual",0.814,8,1
+BA10124,Manchester,Malaga,Europe,Economy,Travel Agent,Multi-City,123,2,129.89,9.1,0,0,0,8,"The food quality exceeded my expectations, great meal options",0.676,9,1
+BA10125,London Heathrow,Singapore,Asia,Economy,Travel Agent,Multi-City,77,1,539.52,4.7,0,0,0,8,Mediocre food but the seat was comfortable enough for a short hop,0.208,12,0
+BA10126,Edinburgh,London Heathrow,Domestic,First,Third Party OTA,One Way,89,4,1057.45,3.5,0,0,0,6,Mediocre food but the seat was comfortable enough for a short hop,-0.083,12,0
+BA10127,Manchester,Malaga,Europe,Economy,Travel Agent,Round Trip,28,2,102.96,2.1,1,1,1,15,"Check-in staff were rude and unhelpful, very poor customer service",-0.959,10,0
+BA10128,London Heathrow,Dubai,Middle East,Economy,Mobile App,One Way,168,4,270.32,8.6,1,1,0,20,"Typical economy experience, got from A to B without any issues",0.16,11,0
+BA10129,Manchester,Malaga,Europe,First,Direct Website,Round Trip,107,3,3504.4,12.8,1,0,0,9,"Outstanding in-flight entertainment, time flew by",0.422,6,0
+BA10130,London Heathrow,New York JFK,Transatlantic,Economy,Direct Website,One Way,73,1,544.21,10.8,0,1,1,5,"Very poor communication during delays, left passengers in the dark",-0.605,10,0
+BA10131,London Heathrow,Sydney,Asia Pacific,First,Mobile App,Round Trip,87,2,13489.99,10.0,0,0,1,12,Rude crew members made the whole journey unpleasant,-0.845,8,0
+BA10132,London Heathrow,Dubai,Middle East,Economy,Third Party OTA,One Way,64,1,273.41,1.6,0,1,0,7,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.852,10,0
+BA10133,London Heathrow,Los Angeles,Transatlantic,Premium Economy,Travel Agent,Round Trip,104,2,1521.46,2.9,1,1,0,15,Mediocre food but the seat was comfortable enough for a short hop,0.176,12,0
+BA10134,Edinburgh,London Heathrow,Domestic,Economy,Third Party OTA,Multi-City,141,3,52.39,8.0,0,0,1,14,Rude crew members made the whole journey unpleasant,-0.469,8,1
+BA10135,London Gatwick,Barcelona,Europe,Economy,Direct Website,Round Trip,141,3,127.71,13.1,1,1,0,2,"Friendly cabin crew and delicious food, perfect experience",0.49,8,1
+BA10136,London City,Amsterdam,Europe,Economy,Third Party OTA,Round Trip,132,1,144.76,1.8,1,0,0,18,"Very poor communication during delays, left passengers in the dark",-0.63,10,0
+BA10137,London Gatwick,Paris CDG,Europe,Economy,Direct Website,Multi-City,16,4,99.12,5.9,1,0,0,13,"Outstanding in-flight entertainment, time flew by",0.683,6,1
+BA10138,London Gatwick,Paris CDG,Europe,Premium Economy,Third Party OTA,One Way,21,2,250.57,12.2,0,0,1,7,"Very poor communication during delays, left passengers in the dark",-0.894,10,0
+BA10139,London Heathrow,New York JFK,Transatlantic,Economy,Third Party OTA,Multi-City,140,1,375.04,9.2,0,0,1,13,"Comfortable seats with good legroom, would definitely fly again",0.549,9,1
+BA10140,London Heathrow,New York JFK,Transatlantic,Economy,Mobile App,Round Trip,26,2,511.72,2.7,0,1,1,1,Impressed by how smoothly everything ran from check-in to landing,0.822,10,1
+BA10141,London Heathrow,Sydney,Asia Pacific,Economy,Travel Agent,Multi-City,154,2,585.72,12.8,1,0,1,18,"On-time departure which was the main thing, rest was fairly average",0.021,11,1
+BA10142,London Heathrow,Dubai,Middle East,First,Third Party OTA,Multi-City,127,1,6461.8,7.3,0,1,0,17,Impressed by how smoothly everything ran from check-in to landing,0.803,10,1
+BA10143,London Heathrow,Singapore,Asia,Economy,Mobile App,One Way,15,2,400.59,2.0,1,1,0,11,"Fairly standard flight, crew were okay and food was passable",0.112,10,1
+BA10144,London Heathrow,Singapore,Asia,Economy,Travel Agent,One Way,173,2,550.4,4.9,0,0,0,10,"Smooth boarding process and on-time departure, very impressed",0.513,8,1
+BA10145,London Heathrow,New York JFK,Transatlantic,Economy,Mobile App,Multi-City,31,2,354.13,7.2,0,0,0,12,"No apology for the three hour delay, extremely disappointing service",-0.806,10,0
+BA10146,London Gatwick,Barcelona,Europe,Economy,Travel Agent,One Way,132,3,154.54,12.6,0,0,0,18,Rude crew members made the whole journey unpleasant,-0.215,8,0
+BA10147,London Heathrow,Dubai,Middle East,Economy,Travel Agent,Multi-City,150,2,329.66,4.3,1,0,0,10,"The food quality exceeded my expectations, great meal options",0.518,9,1
+BA10148,London City,Amsterdam,Europe,First,Third Party OTA,One Way,44,2,3757.12,12.3,0,0,1,1,"The food quality exceeded my expectations, great meal options",0.832,9,1
+BA10149,London Heathrow,Los Angeles,Transatlantic,First,Direct Website,Round Trip,106,1,10329.33,13.3,1,0,0,19,"Seats were uncomfortable and cramped, terrible for a long haul flight",-0.434,11,1
+BA10150,London City,Amsterdam,Europe,Economy,Direct Website,Multi-City,142,1,85.44,2.2,0,0,0,5,"The lounge access was a real bonus, relaxing before the flight",0.565,11,0
+BA10151,London Heathrow,Los Angeles,Transatlantic,Business,Mobile App,Round Trip,50,2,3195.78,4.9,0,0,0,7,"Clean aircraft with modern entertainment system, very enjoyable",0.56,8,1
+BA10152,London Heathrow,Los Angeles,Transatlantic,First,Direct Website,Round Trip,104,1,7427.23,13.1,0,0,1,3,Flight delayed by three hours with no communication from the airline,-0.491,11,0
+BA10153,London Heathrow,New York JFK,Transatlantic,Economy,Mobile App,Multi-City,146,1,453.65,14.0,0,1,0,0,"Smooth boarding process and on-time departure, very impressed",0.811,8,1
+BA10154,Edinburgh,London Heathrow,Domestic,Economy,Third Party OTA,Round Trip,77,1,64.7,7.6,1,0,0,2,"Better than expected legroom in economy, flight was quiet and pleasant",0.91,11,1
+BA10155,London Gatwick,Barcelona,Europe,Economy,Direct Website,One Way,60,3,165.39,7.5,1,0,0,14,"Crew were professional and welcoming, made the long haul bearable",0.768,10,1
+BA10156,London Gatwick,Barcelona,Europe,Business,Third Party OTA,One Way,48,2,828.89,2.9,1,1,0,20,"Seats were uncomfortable and cramped, terrible for a long haul flight",-0.382,11,0
+BA10157,London Gatwick,Paris CDG,Europe,Economy,Travel Agent,Round Trip,24,1,91.33,1.1,0,0,0,3,"Clean aircraft with modern entertainment system, very enjoyable",0.857,8,1
+BA10158,London Gatwick,Barcelona,Europe,Business,Direct Website,Multi-City,154,2,721.33,7.9,0,0,0,18,"Average flight, nothing remarkable but nothing terrible either",0.017,8,1
+BA10159,London Gatwick,Paris CDG,Europe,Economy,Mobile App,One Way,78,1,124.68,7.6,1,1,1,20,"The food quality exceeded my expectations, great meal options",0.661,9,1
+BA10160,Edinburgh,London Heathrow,Domestic,Economy,Third Party OTA,Round Trip,35,1,78.21,14.1,0,0,0,20,"Decent entertainment selection, flight was a bit bumpy at times",0.237,10,1
+BA10161,London Heathrow,Dubai,Middle East,Economy,Travel Agent,Multi-City,178,1,355.94,4.6,0,0,1,12,"Efficient check-in process, no queues, flight was punctual",0.981,8,1
+BA10162,London Gatwick,Paris CDG,Europe,Economy,Direct Website,Multi-City,52,2,145.09,12.0,0,1,0,2,"Boarding was chaotic and disorganized, very stressful experience",-0.386,8,1
+BA10163,London Gatwick,Paris CDG,Europe,First,Third Party OTA,Round Trip,163,1,2104.97,13.4,0,0,0,16,"The food quality exceeded my expectations, great meal options",0.829,9,1
+BA10164,London Gatwick,Paris CDG,Europe,Business,Direct Website,One Way,138,2,901.08,6.2,0,1,0,20,"Standard service, expected better but it was acceptable overall",0.208,9,0
+BA10165,London Gatwick,Barcelona,Europe,Premium Economy,Direct Website,Round Trip,26,1,273.51,2.8,1,0,0,16,"Very poor communication during delays, left passengers in the dark",-0.554,10,0
+BA10166,London Heathrow,New York JFK,Transatlantic,Premium Economy,Direct Website,One Way,107,4,1028.52,2.1,0,1,0,15,"Better than expected legroom in economy, flight was quiet and pleasant",0.964,11,1
+BA10167,London City,Amsterdam,Europe,Economy,Direct Website,One Way,12,3,151.2,3.0,0,0,0,17,"Better than expected legroom in economy, flight was quiet and pleasant",0.606,11,1
+BA10168,Manchester,Malaga,Europe,Premium Economy,Third Party OTA,Round Trip,104,2,361.56,3.6,1,0,0,6,Impressed by how smoothly everything ran from check-in to landing,0.659,10,1
+BA10169,London Heathrow,Los Angeles,Transatlantic,Business,Direct Website,Multi-City,48,1,3555.76,2.3,0,0,0,18,"Smooth boarding process and on-time departure, very impressed",0.557,8,0
+BA10170,London Gatwick,Barcelona,Europe,Premium Economy,Mobile App,Multi-City,77,3,292.41,9.0,1,0,0,13,"Boarding was chaotic and disorganized, very stressful experience",-0.893,8,1
+BA10171,Edinburgh,London Heathrow,Domestic,Premium Economy,Third Party OTA,Round Trip,125,2,130.69,1.5,1,1,0,19,"Boarding was chaotic and disorganized, very stressful experience",-0.255,8,1
+BA10172,London Gatwick,Barcelona,Europe,Economy,Third Party OTA,Round Trip,50,3,125.3,1.2,0,0,1,18,"Fairly standard flight, crew were okay and food was passable",0.161,10,1
+BA10173,London Heathrow,Singapore,Asia,Economy,Direct Website,One Way,58,2,477.3,12.1,0,0,1,17,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.739,10,1
+BA10174,London Gatwick,Barcelona,Europe,Business,Direct Website,Multi-City,113,2,829.61,6.8,0,1,1,2,"Standard service, expected better but it was acceptable overall",0.194,9,0
+BA10175,London Heathrow,Los Angeles,Transatlantic,Economy,Mobile App,Multi-City,151,2,334.94,8.1,1,1,1,11,"Flight met basic expectations, nothing to write home about",0.153,9,1
+BA10176,Edinburgh,London Heathrow,Domestic,Business,Mobile App,One Way,75,1,603.55,14.4,1,0,0,1,"Better than expected legroom in economy, flight was quiet and pleasant",0.709,11,0
+BA10177,London Heathrow,Dubai,Middle East,First,Mobile App,Round Trip,38,2,6216.71,6.3,0,0,0,2,"Check-in was fine, nothing to complain about but nothing special",0.096,10,0
+BA10178,London Heathrow,Sydney,Asia Pacific,First,Travel Agent,One Way,125,1,16234.74,6.2,0,0,0,17,"Crew were professional and welcoming, made the long haul bearable",0.908,10,1
+BA10179,London Gatwick,Paris CDG,Europe,Economy,Third Party OTA,One Way,83,3,150.22,11.5,0,0,1,20,"Great value for money, the service quality was surprisingly high",0.478,10,0
+BA10180,London City,Amsterdam,Europe,Economy,Direct Website,Round Trip,113,1,95.08,2.0,0,1,0,8,"Check-in was fine, nothing to complain about but nothing special",-0.019,10,0
+BA10181,London Gatwick,Barcelona,Europe,Economy,Direct Website,One Way,171,3,147.44,7.3,0,1,1,6,"Efficient check-in process, no queues, flight was punctual",0.775,8,1
+BA10182,London Heathrow,Dubai,Middle East,Business,Mobile App,Multi-City,175,1,2364.6,2.2,1,1,0,3,"Clean aircraft with modern entertainment system, very enjoyable",0.89,8,0
+BA10183,London Gatwick,Barcelona,Europe,Economy,Mobile App,One Way,35,2,138.6,13.4,0,0,0,4,"Seats were uncomfortable and cramped, terrible for a long haul flight",-0.576,11,1
+BA10184,Edinburgh,London Heathrow,Domestic,First,Third Party OTA,Round Trip,23,3,1923.98,4.2,1,1,1,2,"Smooth boarding process and on-time departure, very impressed",0.754,8,1
+BA10185,Edinburgh,London Heathrow,Domestic,Business,Travel Agent,Multi-City,7,3,395.22,7.6,1,0,0,7,"Entertainment system kept crashing, screens were dirty and outdated",-0.836,9,0
+BA10186,London Heathrow,Los Angeles,Transatlantic,Economy,Third Party OTA,Multi-City,153,1,332.8,11.2,0,0,0,5,"Average flight, nothing remarkable but nothing terrible either",0.295,8,0
+BA10187,London Heathrow,Los Angeles,Transatlantic,Economy,Direct Website,Round Trip,68,1,441.31,8.1,0,0,1,17,"Check-in was fine, nothing to complain about but nothing special",0.103,10,0
+BA10188,London Heathrow,Dubai,Middle East,Economy,Direct Website,One Way,21,2,333.15,10.4,0,0,0,9,"Crew were professional and welcoming, made the long haul bearable",0.493,10,1
+BA10189,London Heathrow,Singapore,Asia,Economy,Mobile App,Round Trip,112,1,555.62,7.6,1,0,0,5,Flight delayed by three hours with no communication from the airline,-0.753,11,0
+BA10190,London Gatwick,Barcelona,Europe,Business,Travel Agent,Round Trip,96,1,1263.43,10.5,1,0,0,8,"Entertainment system kept crashing, screens were dirty and outdated",-0.414,9,1
+BA10191,Edinburgh,London Heathrow,Domestic,First,Direct Website,One Way,117,2,1230.01,10.9,1,0,0,7,"Better than expected legroom in economy, flight was quiet and pleasant",0.74,11,1
+BA10192,London Heathrow,New York JFK,Transatlantic,Economy,Direct Website,Round Trip,12,1,304.4,5.2,0,0,0,7,"The food quality exceeded my expectations, great meal options",0.507,9,0
+BA10193,London Gatwick,Paris CDG,Europe,First,Travel Agent,One Way,20,2,3536.5,12.7,0,0,1,14,Impressed by how smoothly everything ran from check-in to landing,0.941,10,1
+BA10194,London Heathrow,Sydney,Asia Pacific,Economy,Direct Website,Multi-City,117,1,438.38,10.8,1,0,0,6,"Great value for money, the service quality was surprisingly high",0.871,10,1
+BA10195,Manchester,Malaga,Europe,Economy,Mobile App,Round Trip,105,1,163.88,2.2,1,0,0,9,"Boarding was chaotic and disorganized, very stressful experience",-0.328,8,0
+BA10196,Manchester,Malaga,Europe,Economy,Third Party OTA,One Way,16,4,159.37,8.7,0,0,0,2,Staff went above and beyond to make the journey pleasant,0.456,10,0
+BA10197,Manchester,Malaga,Europe,Economy,Third Party OTA,Round Trip,152,2,110.46,7.0,0,0,0,10,"The food quality exceeded my expectations, great meal options",0.542,9,1
+BA10198,London Heathrow,Singapore,Asia,Economy,Mobile App,Round Trip,150,1,490.27,12.5,0,1,1,8,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.68,10,1
+BA10199,London Heathrow,Los Angeles,Transatlantic,Economy,Travel Agent,Multi-City,179,2,366.98,12.0,1,0,0,8,"Better than expected legroom in economy, flight was quiet and pleasant",0.597,11,1
+BA10200,London Heathrow,Dubai,Middle East,Economy,Third Party OTA,One Way,143,2,235.51,12.1,1,0,1,6,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.461,10,1
+BA10201,London Gatwick,Barcelona,Europe,First,Direct Website,Multi-City,151,1,3226.13,2.4,0,1,0,10,"Average flight, nothing remarkable but nothing terrible either",0.299,8,1
+BA10202,London City,Amsterdam,Europe,Economy,Mobile App,Multi-City,111,3,113.73,1.2,0,1,0,4,"Excellent service throughout the flight, crew were attentive and friendly",0.63,10,1
+BA10203,Edinburgh,London Heathrow,Domestic,Business,Mobile App,Multi-City,76,1,378.13,14.4,1,0,0,20,"Typical economy experience, got from A to B without any issues",-0.076,11,1
+BA10204,Manchester,Malaga,Europe,Economy,Third Party OTA,Multi-City,92,1,116.62,1.6,1,0,1,8,Lost my luggage and the customer service was completely useless,-0.27,10,0
+BA10205,London City,Amsterdam,Europe,Business,Travel Agent,Multi-City,60,4,1191.17,12.4,0,0,0,18,Impressed by how smoothly everything ran from check-in to landing,0.545,10,1
+BA10206,London Gatwick,Paris CDG,Europe,Economy,Mobile App,Round Trip,61,2,142.85,12.3,0,0,0,6,"Decent entertainment selection, flight was a bit bumpy at times",0.266,10,1
+BA10207,London City,Amsterdam,Europe,Business,Travel Agent,Round Trip,126,1,665.45,13.4,0,1,1,5,"Great value for money, the service quality was surprisingly high",0.531,10,1
+BA10208,London Gatwick,Barcelona,Europe,Economy,Direct Website,Round Trip,151,2,164.69,5.4,1,0,0,3,"Smooth boarding process and on-time departure, very impressed",0.908,8,0
+BA10209,London Gatwick,Barcelona,Europe,Economy,Mobile App,Multi-City,112,2,142.26,11.9,0,0,1,18,"Decent entertainment selection, flight was a bit bumpy at times",-0.03,10,0
+BA10210,London Gatwick,Paris CDG,Europe,Economy,Travel Agent,Round Trip,46,2,165.08,3.8,1,0,0,19,"Flight met basic expectations, nothing to write home about",0.057,9,0
+BA10211,Edinburgh,London Heathrow,Domestic,Economy,Third Party OTA,Round Trip,85,2,45.73,0.9,0,0,0,14,"Clean aircraft with modern entertainment system, very enjoyable",0.501,8,0
+BA10212,London Heathrow,Singapore,Asia,Economy,Direct Website,One Way,66,2,628.54,5.9,0,0,0,17,Flight delayed by three hours with no communication from the airline,-0.691,11,0
+BA10213,London City,Amsterdam,Europe,Business,Mobile App,Round Trip,116,1,734.64,8.3,1,0,1,2,Mediocre food but the seat was comfortable enough for a short hop,-0.092,12,1
+BA10214,London Heathrow,Los Angeles,Transatlantic,Economy,Third Party OTA,Multi-City,8,1,323.77,4.4,1,1,0,17,"The seat I paid extra for was broken, no compensation offered",-0.288,11,1
+BA10215,London Heathrow,Sydney,Asia Pacific,Economy,Mobile App,Round Trip,13,1,503.66,2.1,1,0,0,6,"Cabin was too hot for the entire duration, staff ignored complaints",-0.877,11,0
+BA10216,London Heathrow,Singapore,Asia,Economy,Travel Agent,Round Trip,122,3,403.79,5.8,0,0,0,12,"Efficient check-in process, no queues, flight was punctual",0.683,8,0
+BA10217,London City,Amsterdam,Europe,Economy,Travel Agent,One Way,120,1,140.07,3.9,1,0,0,18,"Flight met basic expectations, nothing to write home about",-0.075,9,0
+BA10218,London Heathrow,New York JFK,Transatlantic,Premium Economy,Third Party OTA,Multi-City,176,3,1093.53,11.8,0,1,0,16,"No apology for the three hour delay, extremely disappointing service",-0.811,10,0
+BA10219,Edinburgh,London Heathrow,Domestic,Economy,Direct Website,One Way,45,4,59.78,2.8,0,0,0,20,"Comfortable seats with good legroom, would definitely fly again",0.885,9,1
+BA10220,Edinburgh,London Heathrow,Domestic,Economy,Travel Agent,Multi-City,18,1,61.24,11.5,0,0,0,16,"Very poor communication during delays, left passengers in the dark",-0.739,10,0
+BA10221,London Heathrow,Los Angeles,Transatlantic,Premium Economy,Mobile App,Round Trip,146,2,863.18,4.4,1,0,1,13,"Seats were uncomfortable and cramped, terrible for a long haul flight",-0.26,11,0
+BA10222,London City,Amsterdam,Europe,Business,Third Party OTA,Round Trip,45,1,928.2,13.4,0,0,1,15,"Great value for money, the service quality was surprisingly high",0.808,10,1
+BA10223,London Gatwick,Barcelona,Europe,Economy,Travel Agent,One Way,80,1,103.15,4.5,1,0,0,10,"Wifi did not work despite being charged for it, no refund provided",-0.452,12,0
+BA10224,London Gatwick,Paris CDG,Europe,Business,Direct Website,Round Trip,114,1,1210.98,6.3,0,1,1,16,"Typical economy experience, got from A to B without any issues",0.204,11,0
+BA10225,Manchester,Malaga,Europe,Business,Direct Website,Round Trip,50,3,1275.49,6.2,0,1,0,16,"Excellent service throughout the flight, crew were attentive and friendly",0.55,10,1
+BA10226,London Heathrow,Los Angeles,Transatlantic,First,Direct Website,Round Trip,96,1,9221.55,4.7,0,1,0,2,"Better than expected legroom in economy, flight was quiet and pleasant",0.685,11,1
+BA10227,London Gatwick,Paris CDG,Europe,Economy,Mobile App,Multi-City,55,3,127.12,13.3,0,0,0,15,"Boarding was chaotic and disorganized, very stressful experience",-0.835,8,0
+BA10228,London Heathrow,Dubai,Middle East,Business,Direct Website,Round Trip,65,2,2242.23,6.2,1,0,0,19,Mediocre food but the seat was comfortable enough for a short hop,0.07,12,1
+BA10229,London Heathrow,Los Angeles,Transatlantic,Economy,Travel Agent,Multi-City,166,2,584.58,4.9,0,0,1,20,Impressed by how smoothly everything ran from check-in to landing,0.465,10,1
+BA10230,London Heathrow,Dubai,Middle East,Business,Mobile App,Round Trip,154,1,3320.79,8.8,1,0,0,1,"The food quality exceeded my expectations, great meal options",0.833,9,1
+BA10231,Edinburgh,London Heathrow,Domestic,Economy,Travel Agent,Multi-City,57,2,63.31,4.8,0,0,0,5,"Cabin was too hot for the entire duration, staff ignored complaints",-0.275,11,0
+BA10232,London City,Amsterdam,Europe,Economy,Travel Agent,Multi-City,144,2,102.67,5.9,1,0,0,10,Impressed by how smoothly everything ran from check-in to landing,0.94,10,1
+BA10233,Edinburgh,London Heathrow,Domestic,Economy,Third Party OTA,Round Trip,121,1,79.36,6.4,0,0,0,9,"The seat I paid extra for was broken, no compensation offered",-0.245,11,1
+BA10234,London Heathrow,Dubai,Middle East,Economy,Mobile App,One Way,105,4,247.87,9.5,1,0,0,10,"Typical economy experience, got from A to B without any issues",-0.043,11,0
+BA10235,London Heathrow,New York JFK,Transatlantic,Premium Economy,Travel Agent,Round Trip,44,2,1265.75,0.8,0,0,0,12,"Crew were professional and welcoming, made the long haul bearable",0.858,10,1
+BA10236,Manchester,Malaga,Europe,Economy,Travel Agent,Round Trip,83,2,104.9,7.7,0,0,1,12,Flight delayed by three hours with no communication from the airline,-0.459,11,0
+BA10237,London Heathrow,Sydney,Asia Pacific,Economy,Direct Website,Round Trip,77,4,666.08,11.1,0,0,0,11,"Very poor communication during delays, left passengers in the dark",-0.523,10,0
+BA10238,London Heathrow,Dubai,Middle East,Premium Economy,Direct Website,Round Trip,58,2,628.97,4.3,0,0,0,20,"The lounge access was a real bonus, relaxing before the flight",0.413,11,1
+BA10239,Manchester,Malaga,Europe,Business,Direct Website,Multi-City,13,2,960.47,10.3,1,1,0,6,Flight delayed by three hours with no communication from the airline,-0.961,11,1
+BA10240,London Heathrow,New York JFK,Transatlantic,Economy,Third Party OTA,Multi-City,26,2,558.19,7.6,0,0,1,3,"Great value for money, the service quality was surprisingly high",0.82,10,1
+BA10241,Edinburgh,London Heathrow,Domestic,Economy,Travel Agent,Multi-City,52,1,50.72,13.2,0,0,1,2,"The food quality exceeded my expectations, great meal options",0.424,9,1
+BA10242,Edinburgh,London Heathrow,Domestic,First,Third Party OTA,Round Trip,24,2,1206.54,11.9,0,1,0,3,"The lounge access was a real bonus, relaxing before the flight",0.461,11,1
+BA10243,London Heathrow,New York JFK,Transatlantic,Economy,Travel Agent,Multi-City,81,1,544.49,13.9,0,1,0,14,"Better than expected legroom in economy, flight was quiet and pleasant",0.855,11,1
+BA10244,London Heathrow,Sydney,Asia Pacific,First,Direct Website,One Way,88,1,15234.73,2.6,0,0,0,3,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.563,10,1
+BA10245,London Heathrow,New York JFK,Transatlantic,Economy,Direct Website,One Way,152,1,399.43,7.4,1,0,0,4,"Cabin was too hot for the entire duration, staff ignored complaints",-0.855,11,0
+BA10246,London City,Amsterdam,Europe,Economy,Third Party OTA,One Way,12,1,148.47,7.9,0,0,0,10,Flight delayed by three hours with no communication from the airline,-0.436,11,0
+BA10247,Edinburgh,London Heathrow,Domestic,Economy,Third Party OTA,Multi-City,64,1,65.45,7.7,0,1,0,5,"Boarding was chaotic and disorganized, very stressful experience",-0.692,8,0
+BA10248,London City,Amsterdam,Europe,Premium Economy,Mobile App,Round Trip,126,1,368.1,6.9,0,1,0,18,Staff went above and beyond to make the journey pleasant,0.43,10,1
+BA10249,London City,Amsterdam,Europe,Premium Economy,Travel Agent,Round Trip,128,2,224.04,13.0,1,0,0,9,"Efficient check-in process, no queues, flight was punctual",0.647,8,1
+BA10250,Manchester,Malaga,Europe,Economy,Third Party OTA,One Way,94,3,134.4,11.2,0,0,0,3,"Typical economy experience, got from A to B without any issues",0.033,11,0
+BA10251,London Heathrow,Singapore,Asia,Economy,Travel Agent,One Way,163,4,605.48,2.2,0,0,0,13,"Friendly cabin crew and delicious food, perfect experience",0.624,8,1
+BA10252,Edinburgh,London Heathrow,Domestic,Economy,Mobile App,Round Trip,101,1,59.41,7.0,0,0,0,14,"On-time departure which was the main thing, rest was fairly average",0.187,11,1
+BA10253,Edinburgh,London Heathrow,Domestic,Business,Mobile App,One Way,2,2,639.85,10.8,0,0,0,5,"Outstanding in-flight entertainment, time flew by",0.66,6,1
+BA10254,London Heathrow,Dubai,Middle East,Economy,Third Party OTA,Multi-City,154,2,402.34,7.0,0,1,0,9,"Outstanding in-flight entertainment, time flew by",0.631,6,0
+BA10255,London Heathrow,Dubai,Middle East,Economy,Third Party OTA,Multi-City,132,1,326.25,13.4,1,1,0,11,"Terrible ground handling, waited over an hour for bags at carousel",-0.749,11,0
+BA10256,London Heathrow,Dubai,Middle East,First,Mobile App,Multi-City,139,2,7755.75,4.7,0,0,0,17,"Smooth boarding process and on-time departure, very impressed",0.856,8,1
+BA10257,London Gatwick,Paris CDG,Europe,Economy,Direct Website,Round Trip,98,1,166.62,3.6,0,1,1,9,"Check-in staff were rude and unhelpful, very poor customer service",-0.786,10,0
+BA10258,Manchester,Malaga,Europe,Economy,Travel Agent,One Way,27,2,131.15,10.3,1,0,0,9,"Very poor communication during delays, left passengers in the dark",-0.308,10,0
+BA10259,London Heathrow,New York JFK,Transatlantic,Premium Economy,Third Party OTA,One Way,176,1,1465.18,10.4,0,0,1,20,Flight delayed by three hours with no communication from the airline,-0.405,11,1
+BA10260,London Gatwick,Barcelona,Europe,Business,Mobile App,Multi-City,50,1,1153.83,2.5,1,1,1,8,Impressed by how smoothly everything ran from check-in to landing,0.445,10,0
+BA10261,Edinburgh,London Heathrow,Domestic,Economy,Direct Website,One Way,120,2,74.49,8.3,0,0,1,18,"The food quality exceeded my expectations, great meal options",0.957,9,1
+BA10262,London Heathrow,Los Angeles,Transatlantic,First,Travel Agent,Multi-City,57,4,10544.07,5.3,1,1,1,10,Rude crew members made the whole journey unpleasant,-0.596,8,0
+BA10263,London Heathrow,Sydney,Asia Pacific,Economy,Third Party OTA,Multi-City,167,1,676.88,13.3,1,1,0,12,"Cabin was too hot for the entire duration, staff ignored complaints",-0.808,11,0
+BA10264,London Heathrow,Los Angeles,Transatlantic,Premium Economy,Travel Agent,Multi-City,73,1,1133.32,1.9,1,0,1,16,Rude crew members made the whole journey unpleasant,-0.7,8,0
+BA10265,London Heathrow,Los Angeles,Transatlantic,Economy,Direct Website,Multi-City,17,1,324.55,9.6,0,0,0,13,"Check-in staff were rude and unhelpful, very poor customer service",-0.308,10,0
+BA10266,London Heathrow,Los Angeles,Transatlantic,First,Mobile App,Round Trip,118,2,10688.46,7.0,0,1,1,12,"Smooth boarding process and on-time departure, very impressed",0.433,8,1
+BA10267,London Gatwick,Paris CDG,Europe,Premium Economy,Travel Agent,Round Trip,100,2,391.09,2.2,1,0,0,16,"Boarding was chaotic and disorganized, very stressful experience",-0.424,8,1
+BA10268,London Heathrow,Sydney,Asia Pacific,Business,Direct Website,One Way,113,1,3173.91,2.7,1,0,0,20,"Average flight, nothing remarkable but nothing terrible either",0.09,8,1
+BA10269,London Gatwick,Barcelona,Europe,Economy,Mobile App,Round Trip,11,1,101.64,12.5,0,0,1,20,"Very poor communication during delays, left passengers in the dark",-0.562,10,1
+BA10270,London Heathrow,Dubai,Middle East,Economy,Mobile App,Round Trip,158,3,221.42,8.3,0,0,0,20,"The food quality exceeded my expectations, great meal options",0.803,9,1
+BA10271,London Heathrow,Sydney,Asia Pacific,First,Direct Website,One Way,26,1,10162.67,6.9,1,1,1,15,Lost my luggage and the customer service was completely useless,-0.714,10,0
+BA10272,Edinburgh,London Heathrow,Domestic,First,Travel Agent,Multi-City,150,1,984.74,4.6,1,1,0,13,Rude crew members made the whole journey unpleasant,-0.747,8,0
+BA10273,London Gatwick,Barcelona,Europe,Economy,Travel Agent,One Way,119,1,134.96,3.5,0,0,1,17,"Cabin was too hot for the entire duration, staff ignored complaints",-0.559,11,1
+BA10274,London Heathrow,Los Angeles,Transatlantic,First,Direct Website,Round Trip,130,2,13077.24,9.7,0,0,0,15,"Flight met basic expectations, nothing to write home about",0.062,9,0
+BA10275,London Heathrow,Dubai,Middle East,Economy,Third Party OTA,Round Trip,151,2,286.41,10.2,1,1,0,19,"Business class was outstanding, lay-flat seats made the overnight comfortable",0.701,10,1
+BA10276,Manchester,Malaga,Europe,Economy,Third Party OTA,Round Trip,46,2,124.61,4.4,1,1,0,2,"Terrible ground handling, waited over an hour for bags at carousel",-0.226,11,0
+BA10277,London Heathrow,Singapore,Asia,Economy,Mobile App,Multi-City,93,1,352.15,8.7,0,0,1,8,"Average flight, nothing remarkable but nothing terrible either",-0.084,8,0
+BA10278,Edinburgh,London Heathrow,Domestic,Economy,Third Party OTA,Multi-City,97,1,82.85,7.4,1,0,0,11,"Terrible ground handling, waited over an hour for bags at carousel",-0.938,11,0
+BA10279,London City,Amsterdam,Europe,Business,Direct Website,Multi-City,36,1,789.29,6.5,1,0,1,7,"Friendly cabin crew and delicious food, perfect experience",0.786,8,1
+BA10280,London Gatwick,Barcelona,Europe,First,Direct Website,One Way,173,1,2437.59,1.3,1,0,1,16,"The food quality exceeded my expectations, great meal options",0.788,9,1
+BA10281,Edinburgh,London Heathrow,Domestic,Economy,Direct Website,Round Trip,67,4,42.78,3.7,0,0,1,2,"Overbooked flight, had to wait hours before getting a seat",-0.521,10,0
+BA10282,Edinburgh,London Heathrow,Domestic,Premium Economy,Third Party OTA,Round Trip,57,3,181.8,9.0,0,1,0,14,Rude crew members made the whole journey unpleasant,-0.534,8,0
+BA10283,London Heathrow,Los Angeles,Transatlantic,Economy,Third Party OTA,One Way,34,1,537.0,1.3,0,1,0,19,"Better than expected legroom in economy, flight was quiet and pleasant",0.946,11,1
+BA10284,Manchester,Malaga,Europe,Business,Direct Website,Round Trip,124,2,1180.29,10.3,0,0,0,1,"Fairly standard flight, crew were okay and food was passable",0.231,10,0
+BA10285,London Gatwick,Paris CDG,Europe,Economy,Third Party OTA,One Way,90,2,119.74,4.6,1,0,0,2,Rude crew members made the whole journey unpleasant,-0.33,8,0
+BA10286,Manchester,Malaga,Europe,Premium Economy,Travel Agent,Round Trip,2,2,308.01,2.9,1,0,0,3,"The seat I paid extra for was broken, no compensation offered",-0.582,11,0
+BA10287,Edinburgh,London Heathrow,Domestic,Economy,Travel Agent,Multi-City,109,2,65.19,4.2,0,1,0,15,"Boarding was chaotic and disorganized, very stressful experience",-0.682,8,1
+BA10288,London Heathrow,Sydney,Asia Pacific,Business,Travel Agent,Multi-City,102,2,4746.18,11.8,1,1,0,10,"Standard service, expected better but it was acceptable overall",0.199,9,1
+BA10289,Edinburgh,London Heathrow,Domestic,First,Direct Website,Round Trip,100,4,1568.24,1.3,1,1,0,19,"Smooth boarding process and on-time departure, very impressed",0.894,8,1
+BA10290,London Gatwick,Paris CDG,Europe,Premium Economy,Travel Agent,Multi-City,153,1,269.18,11.5,0,0,1,1,"Food was disappointing, cold and tasteless, would not pay for it again",-0.488,12,0
+BA10291,Manchester,Malaga,Europe,Business,Mobile App,Multi-City,44,2,1327.88,3.5,0,0,0,18,Impressed by how smoothly everything ran from check-in to landing,0.4,10,1
+BA10292,London Heathrow,New York JFK,Transatlantic,First,Direct Website,Round Trip,141,1,8756.84,0.8,0,1,0,18,"Flight met basic expectations, nothing to write home about",0.039,9,0
+BA10293,London Heathrow,Dubai,Middle East,Premium Economy,Direct Website,Multi-City,19,2,1050.62,8.5,0,0,0,12,"Smooth boarding process and on-time departure, very impressed",0.882,8,0
+BA10294,London Heathrow,Singapore,Asia,Economy,Third Party OTA,Multi-City,118,3,521.46,6.4,0,0,1,10,"Typical economy experience, got from A to B without any issues",-0.053,11,1
+BA10295,London Gatwick,Barcelona,Europe,Business,Direct Website,Multi-City,68,1,1033.78,4.4,1,0,1,18,Impressed by how smoothly everything ran from check-in to landing,0.849,10,1
+BA10296,London Heathrow,Singapore,Asia,Premium Economy,Mobile App,Round Trip,62,3,1154.25,9.2,0,1,1,15,"Comfortable seats with good legroom, would definitely fly again",0.901,9,0
+BA10297,Manchester,Malaga,Europe,Economy,Third Party OTA,One Way,159,1,166.69,2.5,0,1,1,18,"Flight met basic expectations, nothing to write home about",0.248,9,1
+BA10298,Manchester,Malaga,Europe,Premium Economy,Third Party OTA,Multi-City,9,2,250.96,6.0,0,0,1,6,Impressed by how smoothly everything ran from check-in to landing,0.866,10,1
+BA10299,London Heathrow,Los Angeles,Transatlantic,Economy,Travel Agent,Multi-City,67,1,401.58,5.8,0,1,0,11,Staff went above and beyond to make the journey pleasant,0.683,10,1
